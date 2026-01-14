@@ -1,0 +1,14 @@
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/bin/Debug/net10.0/Mission2Assignment
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/bin/Debug/net10.0/Mission2Assignment.deps.json
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/bin/Debug/net10.0/Mission2Assignment.runtimeconfig.json
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/bin/Debug/net10.0/Mission2Assignment.dll
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/bin/Debug/net10.0/Mission2Assignment.pdb
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.AssemblyInfoInputs.cache
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.AssemblyInfo.cs
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.csproj.CoreCompileInputs.cache
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.dll
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/refint/Mission2Assignment.dll
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.pdb
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/Mission2Assignment.genruntimeconfig.cache
+/Users/gabrielvestergaard/RiderProjects/ConsoleApp2/obj/Debug/net10.0/ref/Mission2Assignment.dll
